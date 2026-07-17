@@ -1,0 +1,7 @@
+gamma,strategy,mode,mean_profit,std_profit,mean_q,std_q
+0.01,inventory,table,68.1658,8.873,0.057,5.1135
+0.01,symmetric,table,68.5988,13.0603,0.021,8.7349
+0.1,inventory,table,63.9018,6.0668,-0.034,2.9893
+0.1,symmetric,table,68.5264,13.1193,-0.033,8.8504
+0.5,inventory,table,23.712,4.9827,-0.047,1.9816
+0.5,symmetric,table,67.9326,12.8438,0.012,9.2166
